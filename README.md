@@ -1,4 +1,4 @@
-# Albik Store 2.0 — E-commerce Demo
+# Albik Store — E-commerce Demo
 
 [![CI](https://github.com/onlytoil/albik-store/actions/workflows/ci.yml/badge.svg)](https://github.com/onlytoil/albik-store/actions/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
