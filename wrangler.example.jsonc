@@ -1,0 +1,14 @@
+{
+  // LOCAL DEMO TEMPLATE ONLY. Do not deploy with placeholder resources.
+  "name": "albik-store-demo",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-27",
+  "observability": { "enabled": true },
+  "d1_databases": [{ "binding": "DB", "database_name": "albik-demo-local", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "drizzle" }],
+  "queues": {
+    "producers": [{ "binding": "ORDERS_QUEUE", "queue": "albik-demo-orders" }],
+    "consumers": [{ "queue": "albik-demo-orders", "max_batch_size": 1, "max_batch_timeout": 1, "max_retries": 3, "retry_delay": 10, "max_concurrency": 1, "dead_letter_queue": "albik-demo-failed" }]
+  },
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "assets": { "directory": "./admin/dist", "binding": "ASSETS", "run_worker_first": true, "html_handling": "none" }
+}

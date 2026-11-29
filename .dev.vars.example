@@ -1,0 +1,6 @@
+# Optional for local admin-only demo; required for Telegram integration
+BOT_TOKEN=
+WEBHOOK_SECRET=
+TEST_USER_ID=
+# Generate your own random value with at least 32 characters
+ADMIN_PASSWORD=

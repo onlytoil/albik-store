@@ -1,0 +1,29 @@
+{
+	"name": "store",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"cf-typegen": "wrangler types",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"typecheck": "tsc --noEmit",
+		"admin:build": "pnpm --dir admin build"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-plugin": "^1.4.3",
+		"@types/node": "^26.6.11",
+		"drizzle-kit": "^0.31.11",
+		"typescript": "^5.5.2",
+		"vitest": "~5.0.3",
+		"wrangler": "^4.168.0"
+	},
+	"dependencies": {
+		"drizzle-orm": "^0.45.4",
+		"grammy": "^1.48.0",
+		"hono": "^4.13.23",
+		"zod": "^4.6.7"
+	}
+}
